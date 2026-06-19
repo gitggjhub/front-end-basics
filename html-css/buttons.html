@@ -8,6 +8,17 @@
         border-radius: 2px;
         cursor: pointer;
         margin-right: 8px;
+        transition: opacity 0.15s;
+    }
+
+    /** pseudo-class: applies only in a certain situation - during hover in this case **/
+    .subscribe-button:hover {
+        opacity: 0.8;
+    }
+
+    /** applies to the button when clicked on **/
+    .subscribe-button:active {
+        opacity: 0.5;
     }
 
     .join-button {
@@ -21,6 +32,20 @@
         border-radius: 2px;
         cursor: pointer;
         margin-right: 8px;
+        transition: background-color 1s,
+            color 1s;
+    }
+
+    /** Note: If we put the transition in the hover, the transition works while we hover on the button
+    but when we take the cursor off the button, there is no transition back to normal **/
+
+    .join-button:hover {
+        background-color: rgb(41,118,211);
+        color: white;
+    }
+
+    .join-button:active {
+        opacity: 0.7;
     }
 
     .tweet-button {
@@ -33,6 +58,11 @@
         font-weight: bold;
         font-size: 15px;
         cursor: pointer;
+        transition: box-shadow 0.15s;
+    }
+
+    .tweet-button:hover {
+        box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.15); /* a(the 4th value) is for the opacity of the color */
     }
 </style>
 
